@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The last factor of the finite even product is at twice the outer index. The explicit factor and the infinite product each include the outer index plus one.",
+      "clause": "ordinary-expansion-left",
+      "conclusion": "The ordinary signed coefficients equal the first displayed single sum.",
+      "definitions": "The finite coefficient extractor uses the corresponding side spacing, leading monomial weights and tower factors from the pinned displayed definition.",
+      "dependencies": "The defining double sum is locally finite. Geometric expansion and the cited product rearrangements use units with constant term one.",
+      "hypotheses": "The fixed sign choices and any stated positive branch or tower condition apply to the coefficientwise formal integer series.",
+      "nonvacuity": "The stated sign choices can all be substituted in the integer series. The explicitly checked low-degree values give an instance of the intended domain.",
+      "quantifiers": "Every degree of the ordinary series with only the first side branch negative.",
+      "scope_and_credit": "Andrews and El Bachraoui give this exact assertion in the frozen source. The stated coefficient comparison keeps the source's full degree range.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "79a889857a84d110fcbb239d93b67650d31b09ce2045039fcb93d7d768758565",
+  "repository": "lean4human/L4H-20270101-111616-6A01-TripodOrdinaryExpansionMinusPlusPlus",
+  "reviewer_operation": "site-review-RGX8t54dIvwDJUcAh6xVat4EeRHPDnyVzl5Wi2KoJMY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The assigned source proposition concerns every degree of the ordinary series with only the first side branch negative. The ordinary signed coefficients equal the first displayed single sum. The last factor of the finite even product is at twice the outer index. The explicit factor and the infinite product each include the outer index plus one. The Lean clause preserves those restrictions and makes the corresponding assertion on integer coefficients.",
+  "source_digest": "4c31f2ecc81b68aca6dd3db8c485b231956d23d0e3649986b40a6d48e4a64621",
+  "target_id": "proposition"
+}
