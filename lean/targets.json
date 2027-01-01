@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "49c0d6b750fc83579a701c05dc0a8ac6d649f51a05f534112c875541be9ba306",
-      "source": {
-        "revision": "bd7b86cd5fd42bd890030444c1ac5c9632c31543",
-        "path": "README.md",
-        "sha256": "4c31f2ecc81b68aca6dd3db8c485b231956d23d0e3649986b40a6d48e4a64621",
-        "authors": [
-          "George E. Andrews",
-          "Mohamed El Bachraoui"
-        ],
-        "locator": "Section 3, page 8, Theorem 3.1, equation (3.2)",
-        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui."
-      },
       "reading": {
         "en": {
           "statement": "$F_{-1,1,1}(q)=\\sum_{m\\ge0}q^m/((q^2;q^2)_m(1-q^{m+1})(q^{m+1};q)_\\infty)$ as an identity of formal series.",
@@ -36,7 +23,44 @@
           "title": "一条普通分支为负号时的单和公式",
           "value": "形式核验作者给出的带符号级数恒等式或系数断言。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The extra factor has degree one more than the summation index. It is separate from the infinite product, which starts at that same degree.",
+        "correspondence": {
+          "conclusion": "$F_{-1,1,1}(q)=\\sum_{m\\ge0}q^m/((q^2;q^2)_m(1-q^{m+1})(q^{m+1};q)_\\infty)$ as an identity of formal series.",
+          "correspondence": "The extra factor has degree one more than the summation index. It is separate from the infinite product, which starts at that same degree.",
+          "definitions": "Use formal series over the integers, with $(u;q)_r=\\prod_{j=0}^{r-1}(1-uq^j)$ and the coefficientwise infinite version. All signs are in $\\{1,-1\\}$. The ordinary family is $F_{a,b,c}=\\sum_{m,n\\ge0}q^{m+n}/((aq;q)_m(bq;q)_n(cq^{m+n+1};q)_\\infty)$. The even and mixed families are obtained by replacing the denominator in this expression by $(aq^2;q^2)_m(bq^2;q^2)_n(cq^{2m+2n+1};q^2)_\\infty$ and the numerator by $q^{2m+2n}$ and $q^{m+2n}$, respectively.",
+          "hypotheses": "All degrees and summation indices are natural numbers. Signs are positive or negative one. Coefficients are integers.",
+          "reviewer": "site-review-RGX8t54dIvwDJUcAh6xVat4EeRHPDnyVzl5Wi2KoJMY",
+          "scope": "All quantifiers in the source passage are preserved, including lower bounds on degrees and parity restrictions.",
+          "source_statement": "$F_{-1,1,1}(q)=\\sum_{m\\ge0}q^m/((q^2;q^2)_m(1-q^{m+1})(q^{m+1};q)_\\infty)$ as an identity of formal series."
+        },
+        "dependencies": "The target imports Mathlib's integer formal power series. All infinite source expressions are read at each coefficient degree by a finite sum and product.",
+        "domains": "All degrees and summation indices are natural numbers. Signs are positive or negative one. Coefficients are integers.",
+        "evidence": {
+          "audit_sha256": "33209da0d7a5af388cbb09c26fd9556d1cc7c6cac2ac584850eec023dc2fcf8e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "79a889857a84d110fcbb239d93b67650d31b09ce2045039fcb93d7d768758565"
+        },
+        "nonvacuity": "The constant coefficient of each of the three signed families is one. The stated finite computations reproduce the first eight coefficients.",
+        "preparer": "site-publication-bd7b86cd5fd42bd890030444c1ac5c9632c31543",
+        "reviewer": "site-review-RGX8t54dIvwDJUcAh6xVat4EeRHPDnyVzl5Wi2KoJMY",
+        "source_sha256": "4c31f2ecc81b68aca6dd3db8c485b231956d23d0e3649986b40a6d48e4a64621",
+        "target_digest": "49c0d6b750fc83579a701c05dc0a8ac6d649f51a05f534112c875541be9ba306"
+      },
+      "source": {
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Section 3, page 8, Theorem 3.1, equation (3.2)",
+        "path": "README.md",
+        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui.",
+        "revision": "bd7b86cd5fd42bd890030444c1ac5c9632c31543",
+        "sha256": "4c31f2ecc81b68aca6dd3db8c485b231956d23d0e3649986b40a6d48e4a64621"
+      },
+      "state": "ready",
+      "target_digest": "49c0d6b750fc83579a701c05dc0a8ac6d649f51a05f534112c875541be9ba306"
     }
   }
 }
